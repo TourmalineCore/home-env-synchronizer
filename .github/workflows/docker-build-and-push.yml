@@ -1,11 +1,6 @@
-name: build and push to dockerhub
+name: Publish Docker Image
 
 on:
-  push:
-    branches:
-      - master
-      - feature/*
-  pull_request:
   workflow_call:
 
 jobs:
